@@ -1,0 +1,34 @@
+# Claude Code (개인 작업 규칙이라 올리지 않음)
+CLAUDE.md
+.claude/
+
+# 비밀번호, API 키
+.env
+.env.*
+!.env.example
+application-secret.yml
+application-secret.properties
+application-local.yml
+application-local.properties
+
+# Java, Gradle 빌드 결과물
+.gradle/
+build/
+out/
+bin/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# 로그, 오류 덤프
+*.log
+logs/
+hs_err_pid*
+
+# IntelliJ, VS Code
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
